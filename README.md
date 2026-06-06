@@ -171,9 +171,9 @@ pd.read_csv('olist_orders_dataset.csv').to_sql('olist_orders', conn)
 
 ## 👤 About
 
-**[Your Name]**
+**LAKHVEER SINGH**
 Aspiring Data Scientist | SQL • Python • Machine Learning
-[LinkedIn](https://linkedin.com) • [GitHub](https://github.com) • [Email](mailto:you@email.com)
+[LinkedIn](https://www.linkedin.com/in/lakhveer-singh-virk/) • [GitHub](https://github.com/Lakhveer-singh) • [Email](lakhveersingh1698@gmail.com)
 
 ---
 
